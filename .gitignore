@@ -5,3 +5,5 @@ electron.exe
 /node-modules
 Code/Voice Activation Extension/obj/
 /Code/Voice Activation Extension/obj/Debug
+Code/Voice Activation Extension/obj/Debug/net9.0/Voice Activation Extension.AssemblyInfoInputs.cache
+Code/Voice Activation Extension/obj/Debug/net9.0/Voice Activation Extension.AssemblyInfo.cs
